@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Srećan rođendan Snežana</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="confetti-zone"></div>
+
+  <section class="hero">
+    <div class="sunset">
+      <canvas class="stars-canvas"></canvas>
+      <div class="sky-gradient"></div>
+      <div class="horizon-line"></div>
+      <div class="ocean">
+        <div class="wave wave-1"></div>
+        <div class="wave wave-2"></div>
+        <div class="wave wave-3"></div>
+      </div>
+      
+      <div class="mountain mountain-far"></div>
+      <div class="mountain mountain-mid"></div>
+      <div class="mountain mountain-close"></div>
+      
+      <div class="sun-container">
+        <div class="sun-rays"></div>
+        <div class="sun"></div>
+        <div class="sun-reflection"></div>
+      </div>
+      
+      <div class="cloud cloud-1"></div>
+      <div class="cloud cloud-2"></div>
+      <div class="cloud cloud-3"></div>
+      
+      <div class="particles"></div>
+      
+      <div class="glow"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1 class="hero-title">Srećan<br>Rođendan</h1>
+        <p class="hero-subtitle">Snežana</p>
+        <div class="hero-underline"></div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Skroluj dolje</span>
+      <div class="mouse"></div>
+    </div>
+  </section>
+
+  <section class="reveal-section">
+    <div class="section-transition section-transition-1">
+      <svg class="transition-svg" viewBox="0 0 1200 100" preserveAspectRatio="none">
+        <path d="M 0,50 Q 300,0 600,50 T 1200,50 L 1200,100 L 0,100 Z" fill="currentColor"></path>
+      </svg>
+      <div class="transition-stars">
+        <div class="transition-star"></div>
+        <div class="transition-star"></div>
+        <div class="transition-star"></div>
+        <div class="transition-star"></div>
+        <div class="transition-star"></div>
+      </div>
+    </div>
+
+    <div class="reveal-text">
+      <h2 class="reveal-word">Tvoj</h2>
+      <h2 class="reveal-word">Poseban</h2>
+      <h2 class="reveal-word">Dan</h2>
+      <div class="reveal-decoration">
+        <span class="deco-dot"></span>
+        <span class="deco-dot"></span>
+        <span class="deco-dot"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="message-section">
+    <div class="section-transition section-transition-2">
+      <svg class="transition-svg" viewBox="0 0 1200 100" preserveAspectRatio="none">
+        <path d="M 0,50 Q 300,100 600,50 T 1200,50 L 1200,0 L 0,0 Z" fill="currentColor"></path>
+      </svg>
+    </div>
+
+    <div class="message-decoration message-deco-top">
+      <span class="decorative-line-side"></span>
+      <span class="decorative-circle"></span>
+      <span class="decorative-line-side"></span>
+    </div>
+
+    <div class="message-box">
+      <div class="message-stars">
+        <span class="message-star">✨</span>
+      </div>
+      <p class="message-text">
+        Neka ovaj dan bude ispunjen<br>
+        elegancijom, radošću i mirom.<br><br>
+        <span class="highlight">Neka ti život bude umetnost, a svaki dan remek-delo!</span>
+      </p>
+      <div class="message-stars message-stars-bottom">
+        <span class="message-star">✨</span>
+      </div>
+    </div>
+
+    <div class="message-decoration message-deco-bottom">
+      <span class="decorative-line-side"></span>
+      <span class="decorative-circle"></span>
+      <span class="decorative-line-side"></span>
+    </div>
+  </section>
+
+  <section class="wish-section">
+    <div class="section-transition section-transition-wish">
+      <svg class="transition-svg" viewBox="0 0 1200 100" preserveAspectRatio="none">
+        <path d="M 0,50 Q 300,0 600,50 T 1200,50 L 1200,100 L 0,100 Z" fill="currentColor"></path>
+      </svg>
+    </div>
+
+    <h3 class="wish-title">Otvorite svoje želje</h3>
+    <div class="wish-grid">
+      <div class="wish-card" data-wish="Neka svaki san postane stvarnost">✨ Iznenađenje</div>
+      <div class="wish-card" data-wish="Zdravlje i sreća svakog dana">🌸 Dobro zdravlje</div>
+      <div class="wish-card" data-wish="Ljubav okružena toplinom i osmehom">❤️ Ljubav</div>
+    </div>
+    <p class="wish-text" id="wishText">Kliknite kartu i otkrijte zlatnu želju.</p>
+  </section>
+
+  <section class="candles-section">
+    <div class="section-transition section-transition-3">
+      <svg class="transition-svg" viewBox="0 0 1200 100" preserveAspectRatio="none">
+        <path d="M 0,50 Q 300,0 600,50 T 1200,50 L 1200,100 L 0,100 Z" fill="currentColor"></path>
+      </svg>
+    </div>
+
+    <h3 class="candles-title">Ugasi sve želje sa svećama</h3>
+    
+    <div class="candles-decoration">
+      <span class="candle-deco"></span>
+      <span class="candle-deco"></span>
+      <span class="candle-deco"></span>
+    </div>
+
+    <div class="candles-container">
+      <div class="candle-group">
+        <div class="candle">
+          <div class="flame"></div>
+        </div>
+        <div class="candle">
+          <div class="flame"></div>
+        </div>
+        <div class="candle">
+          <div class="flame"></div>
+        </div>
+      </div>
+      <button class="blow-button" id="blowBtn">
+        <span>Ugasi svećice</span>
+        <div class="wind-effect"></div>
+      </button>
+    </div>
+    <p class="wishes-text" id="wishesText">Učini čarobnu želju...</p>
+
+    <div class="candles-decoration candles-decoration-bottom">
+      <span class="candle-deco"></span>
+      <span class="candle-deco"></span>
+      <span class="candle-deco"></span>
+    </div>
+  </section>
+
+  <section class="final-section">
+    <div class="section-transition section-transition-4">
+      <svg class="transition-svg" viewBox="0 0 1200 100" preserveAspectRatio="none">
+        <path d="M 0,50 Q 300,100 600,50 T 1200,50 L 1200,0 L 0,0 Z" fill="currentColor"></path>
+      </svg>
+    </div>
+
+    <div class="final-content">
+      <div class="final-decoration">
+        <span class="deco-dot-final"></span>
+        <span class="deco-dot-final"></span>
+        <span class="deco-dot-final"></span>
+      </div>
+      <h2 class="final-title">Srećan Rođendan</h2>
+      <p class="final-text">Sve najlepše želi ti</p>
+      <div class="decorative-line"></div>
+      <p class="team-text">✨ Sunset Tim ✨</p>
+    </div>
+  </section>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  
+  <script src="script.js"></script>
+</body>
+</html>
